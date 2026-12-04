@@ -1,0 +1,45 @@
+{
+  "device": "awning-drive",
+  "boot": "runner-001",
+  "hello": [
+    {
+      "kind": "hello",
+      "site_error_ms": 61
+    },
+    {
+      "kind": "drive-status",
+      "awning": "west-cover",
+      "extension_mm": 1700,
+      "phase": "encoder-stop"
+    }
+  ],
+  "actions": {
+    "part-retract": [
+      {
+        "kind": "drive-status",
+        "awning": "west-cover",
+        "extension_mm": 1340,
+        "phase": "moving"
+      },
+      {
+        "kind": "tension",
+        "awning": "west-cover",
+        "west_n": 64,
+        "east_n": 23
+      },
+      {
+        "kind": "drive-status",
+        "awning": "west-cover",
+        "extension_mm": 880,
+        "phase": "encoder-stop",
+        "delay_ms": 5
+      },
+      {
+        "kind": "tension",
+        "awning": "west-cover",
+        "west_n": 51,
+        "east_n": 50
+      }
+    ]
+  }
+}
