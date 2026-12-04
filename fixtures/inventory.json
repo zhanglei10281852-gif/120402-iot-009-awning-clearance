@@ -1,0 +1,35 @@
+{
+  "awnings": {
+    "west-cover": {
+      "travel_mm": [
+        0,
+        2200
+      ],
+      "corner": "J"
+    },
+    "south-cover": {
+      "travel_mm": [
+        0,
+        1900
+      ],
+      "corner": "J"
+    }
+  },
+  "probes": {
+    "wx-side": {
+      "position": "west-eave"
+    },
+    "wx-open": {
+      "position": "open-corner"
+    }
+  },
+  "uses": {
+    "stock": {
+      "clear_turn_mm": 1550
+    },
+    "queue": {
+      "dry_width_mm": 900
+    }
+  },
+  "street_width_mm": 3400
+}
